@@ -1,16 +1,17 @@
-## Hi there 👋
+# Tanzeel Ur Rehman
 
-<!--
-**Tanzeel8/Tanzeel8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+BS Mathematics graduate with over 2.5 years of experience as a Quality Observer at Master Textile Mills Limited, Lahore (Spinning Division), where my work involved data reporting and lab testing records for cotton and yarn samples.
 
-Here are some ideas to get you started:
+## Skills
+- MS Excel & Google Sheets
+- Data Entry & Record Keeping
+- MS Office
+- Python — data cleaning with Pandas (learning & practice)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+- Learning Data Analytics through DigiSkills
+- Building Excel and Python data-cleaning projects
+
+## Looking For
+Data Entry / Computer Operator / Junior Data Analyst roles in Punjab or Islamabad, Pakistan.
